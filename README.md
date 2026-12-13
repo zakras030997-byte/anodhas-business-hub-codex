@@ -6,6 +6,10 @@ A local Codex plugin that connects an existing ANODHAS Business Hub installation
 
 This repository contains the marketplace manifest, plugin manifest, and launcher. Running the plugin requires the separately installed ANODHAS Business Hub preproduction runtime. The launcher uses the existing local SQLite database and Obsidian preproduction cards.
 
+## ChatGPT Sites
+
+[Business Hub Setup for ChatGPT Sites](sites/README.md) is a separate preview package with 37 server tools. Its data store is independent of the local Codex installation.
+
 ## Install
 
 From the root of a local clone:
