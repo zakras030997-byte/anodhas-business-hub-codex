@@ -2,15 +2,25 @@
 
 ![ANODHAS Business Hub — Codex, MCP, macOS](assets/business-hub-cover.jpg)
 
+## Business Hub for ChatGPT and MCP clients · 0.1.25
+
+[Инструкция на русском](hosted/README.md) · [Plugin ZIP](hosted/anodhas-business-hub-chatgpt-0.1.25.zip) · [Skill ZIP](hosted/anodhas-business-hub-skill-0.1.25.zip) · [Checksums](hosted/SHA256SUMS)
+
+To connect your assistant to the hosted CRM, copy the [setup request](hosted/connect.txt) into a compatible client. Sign in through Business Hub and select your project. The plugin bundles the skill and remote MCP configuration. For direct MCP use, connect to `https://anodhas.com/business-hub/mcp` and use the standalone skill.
+
+The [client source](hosted/plugin/) and [offline build script](hosted/build.py) are available under MIT. The CRM backend is a separate hosted service. A Business Hub account and project access are required. Run `python3 hosted/build.py --check` to verify both packages from source.
+
+## Local Codex plugin for macOS
+
 A local Codex plugin that connects an existing ANODHAS Business Hub installation on macOS over MCP (stdio). It exposes 24 tools across six business modules, including pricing, discounts, supplier comparison, cash forecasts, delivery planning, and order drafts.
 
-This repository contains the marketplace manifest, plugin manifest, and launcher. Running the plugin requires the separately installed ANODHAS Business Hub preproduction runtime. The launcher uses the existing local SQLite database and Obsidian preproduction cards.
+The local integration includes the marketplace manifest, plugin manifest, and launcher. Running the plugin requires the separately installed ANODHAS Business Hub preproduction runtime. The launcher uses the existing local SQLite database and Obsidian preproduction cards.
 
 ## ChatGPT Sites
 
 [Business Hub Setup for ChatGPT Sites](sites/README.md) is a separate preview package with 37 server tools. Its data store is independent of the local Codex installation.
 
-## Install
+## Install the local Codex plugin
 
 From the root of a local clone:
 

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "ANODHAS"
+  },
+  "description": "Работа с закупками, складом, финансами и напоминаниями в выбранном проекте ANODHAS Business Hub.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "defaultPrompt": [
+          "Покажи мой проект, роль и доступные действия без изменений в CRM."
+        ],
+        "displayName": "ANODHAS Business Hub",
+        "shortDescription": "Управление проектом CRM по вашим правам"
+      },
+      "onboardingSkill": "./skills/anodhas-business-hub/SKILL.md"
+    }
+  },
+  "homepage": "https://anodhas.com/business-hub/agent",
+  "name": "anodhas-business-hub",
+  "version": "0.1.25"
+}
